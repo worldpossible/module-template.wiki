@@ -1,3 +1,3 @@
 Guides for RACHEL module creation
 
-* [Video Quality Guide]
+* [[Video Quality Guide]]

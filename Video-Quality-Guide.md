@@ -10,7 +10,7 @@ These settings will work best with Khan Academy style videos - that is, graphics
 
 ## HandBrake Settings
 
-Handbrake is a great utility for batch-compressing videos. You can [download Handbrake here|https://handbrake.fr/].
+Handbrake is a great utility for batch-compressing videos. You can [download Handbrake here](https://handbrake.fr/).
 
 These settings are described in terms of Handbrake 0.9, but can probably be used in some manner with any x264 compression program. On Handbrake, we start with the "Normal" preset and then make the following adjustments:
 
@@ -26,7 +26,7 @@ Audio:
 
 ## HandBrakeCLI
 
-Alternately, you can use the [CLI version of Handbrake|https://handbrake.fr/downloads2.php] with the following settings:
+Alternately, you can use the [CLI version of Handbrake](https://handbrake.fr/downloads2.php) with the following settings:
 
 ```
 /usr/local/bin/HandBrakeCLI \
@@ -57,6 +57,6 @@ Alternately, you can use the [CLI version of Handbrake|https://handbrake.fr/down
 --output smallfile.mp4
 ```
 
-[More info on HandBrakeCLI is available here|https://trac.handbrake.fr/wiki/CLIGuide]
+[More info on HandBrakeCLI is available here](https://trac.handbrake.fr/wiki/CLIGuide)
 
-If you want to build it for a Red Hat based distro, like CentOS, I was able to do so [using the instructions here|http://www.dandev.com/2013/10/install-handbrake-cli-v0-9-9-centos-6-4/], but I had to download HandBrake-0.9.9.tar.bz from [the Old Releases page|https://handbrake.fr/old.php].
+If you want to build it for a Red Hat based distro, like CentOS, I was able to do so [using the instructions here](http://www.dandev.com/2013/10/install-handbrake-cli-v0-9-9-centos-6-4/), but I had to download HandBrake-0.9.9.tar.bz from [the Old Releases page](https://handbrake.fr/old.php].

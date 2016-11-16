@@ -19,7 +19,7 @@ Video:
 * x264 Constant Quality RF: 32 (slider on the main pane)
 * x264 Preset: medium, Tune: none (dropdown on the main pane)
 * H.264 Profile: baseline, Level: 3.0 (dropdown on the main pane) 
-* Fast Decode, Web Optimized (checkboxes on the main pane)
+* Web Optimized, iPod Support, Fast Decode (checkboxes on the main pane)
 
 Audio:
 * AAC Mono 48kbps (under the audio tab)
